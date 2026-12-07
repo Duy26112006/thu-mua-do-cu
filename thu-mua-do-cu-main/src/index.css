@@ -4,13 +4,13 @@
 
 /* ─── CSS Variables ─────────────────────────────────── */
 :root {
-    --walnut: #13283D;
-    --amber: #D9621C;
-    --gold: #F0923A;
-    --cream: #F8F6F2;
-    --sand: #EEE7DC;
-    --charcoal: #1F2A37;
-    --muted: #5B6673;
+    --walnut: #1C1917;
+    --amber: #E4570F;
+    --gold: #F97316;
+    --cream: #FFFAF5;
+    --sand: #FFF0E3;
+    --charcoal: #292524;
+    --muted: #57534E;
 }
 
 /* ─── Base ───────────────────────────────────────────── */
@@ -25,7 +25,7 @@ html {
 
 body {
   font-family: 'Be Vietnam Pro', system-ui, sans-serif;
-  background-color: var(--cream);
+  background-color: #FFFFFF;
   color: var(--charcoal);
   overflow-x: hidden;
 }
@@ -58,7 +58,7 @@ h1, h2, h3, h4 {
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, var(--amber) 0%, var(--gold) 60%, #F6B65E 100%);
+  background: linear-gradient(135deg, var(--amber) 0%, var(--gold) 60%, #FB923C 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -69,11 +69,11 @@ h1, h2, h3, h4 {
   background: linear-gradient(135deg, var(--amber), var(--gold));
   color: white;
   transition: all 0.35s cubic-bezier(.4,0,.2,1);
-  box-shadow: 0 4px 20px rgba(217,98,28,0.35);
+  box-shadow: 0 4px 20px rgba(228,87,15,0.35);
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(217,98,28,0.5);
+  box-shadow: 0 8px 30px rgba(228,87,15,0.5);
 }
 
 .btn-ghost {
@@ -107,7 +107,7 @@ h1, h2, h3, h4 {
 }
 .card-hover:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 50px rgba(19,40,61,0.18);
+  box-shadow: 0 20px 50px rgba(28,25,23,0.18);
 }
 
 /* ─── Zalo float button ──────────────────────────────── */
@@ -150,13 +150,13 @@ img[loading="lazy"].loaded {
 
 .home-hero {
   background:
-    radial-gradient(circle at 88% 18%, rgba(217,98,28, 0.16), transparent 34%),
-    linear-gradient(155deg, #1B3A57 0%, #142C44 52%, #0E1F31 100%);
+    radial-gradient(circle at 90% 10%, rgba(249,115,22,0.10), transparent 40%),
+    linear-gradient(180deg, #FFF6EE 0%, #FFFFFF 70%);
 }
 
 .hero-title {
-  font-size: clamp(1.55rem, 6.4vw, 1.82rem);
-  line-height: 1.18;
+  font-size: clamp(1.6rem, 6.8vw, 1.95rem);
+  line-height: 1.22;
 }
 
 @media (min-width: 768px) {
@@ -166,13 +166,6 @@ img[loading="lazy"].loaded {
   }
 }
 
-@media (min-width: 1024px) {
-  .home-hero {
-    background:
-      radial-gradient(circle at 82% 44%, rgba(217,98,28, 0.2), transparent 28%),
-      linear-gradient(125deg, #1B3A57 0%, #142C44 50%, #0E1F31 100%);
-  }
-}
 
 /* ─── Number stat ────────────────────────────────────── */
 .stat-number {
@@ -194,7 +187,7 @@ img[loading="lazy"].loaded {
 }
 .form-input:focus {
   border-color: var(--amber);
-  box-shadow: 0 0 0 3px rgba(217,98,28,0.12);
+  box-shadow: 0 0 0 3px rgba(228,87,15,0.12);
 }
 .form-input::placeholder {
   color: var(--muted);
@@ -240,5 +233,13 @@ img[loading="lazy"].loaded {
     pointer-events: none;
     opacity: 0;
     transform: translateY(1rem);
+  }
+}
+
+/* ─── Thanh liên hệ cuối màn hình (điện thoại) ───────── */
+@media (max-width: 1023px) {
+  .mobile-menu-open .zalo-contact-bar {
+    visibility: hidden;
+    pointer-events: none;
   }
 }

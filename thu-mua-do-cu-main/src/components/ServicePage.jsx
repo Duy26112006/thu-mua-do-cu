@@ -33,7 +33,7 @@ export default function ServicePage({ service }) {
       <section
         data-service-hero
         className="relative overflow-hidden border-b border-amber/10 pb-12 pt-24 md:pb-20 md:pt-32"
-        style={{ background: '#FBF8F3' }}
+        style={{ background: 'linear-gradient(180deg, #FFF6EE 0%, #FFFFFF 75%)' }}
       >
         <div className="pointer-events-none absolute -right-24 top-20 h-72 w-72 rounded-full bg-sand/70 blur-3xl md:h-96 md:w-96" />
         <div className="pointer-events-none absolute -left-28 bottom-0 h-64 w-64 rounded-full bg-white blur-3xl" />
@@ -77,14 +77,14 @@ export default function ServicePage({ service }) {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={(event) => handleContactConversion(event, ZALO_URL, { openInNewTab: true })}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0068FF] px-5 py-3.5 text-sm font-semibold text-white shadow-lg transition-transform hover:-translate-y-0.5 sm:px-7"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border-[1.5px] border-[#0068FF] bg-white px-5 py-3.5 text-sm font-semibold text-[#0068FF] transition-transform hover:-translate-y-0.5 sm:px-7"
                 >
                   <img src="/images/zalo-icon.png" alt="" width="22" height="22" className="h-[22px] w-[22px] object-contain" /> Gửi ảnh qua Zalo
                 </a>
               </div>
             </div>
 
-            <figure className="aspect-[4/3] overflow-hidden rounded-[22px] border border-white bg-white shadow-[0_22px_60px_rgba(19,40,61,0.16)] md:rounded-[28px] lg:h-[clamp(400px,32vw,500px)] lg:aspect-auto">
+            <figure className="aspect-[4/3] overflow-hidden rounded-[22px] border border-white bg-white shadow-[0_22px_60px_rgba(28,25,23,0.16)] md:rounded-[28px] lg:h-[clamp(400px,32vw,500px)] lg:aspect-auto">
               {hasHeroCollage ? (
                 <div className="grid h-full w-full grid-cols-[58%_42%] grid-rows-2 gap-1.5 bg-white p-1.5">
                   {service.heroImages.map((image, index) => (
@@ -236,10 +236,10 @@ export default function ServicePage({ service }) {
             </ul>
           </div>
 
-          <aside className="rounded-3xl p-7 text-cream md:p-10" style={{ background: 'var(--walnut)' }}>
-            <p className="section-tag mb-4">Liên hệ trực tiếp</p>
+          <aside className="rounded-3xl p-7 text-white md:p-10" style={{ background: 'linear-gradient(135deg, #E4570F 0%, #F97316 100%)' }}>
+            <p className="mb-4 font-body text-xs font-semibold uppercase tracking-[0.2em] text-white/85">Liên hệ trực tiếp</p>
             <h2 className="mb-4 font-display text-3xl font-700 lg:text-[clamp(2.25rem,3vw,2.875rem)]">Gửi hình ảnh để trao đổi hiện trạng</h2>
-            <p className="mb-7 font-body text-sm leading-6 text-cream/70 lg:text-base lg:leading-7">
+            <p className="mb-7 font-body text-sm leading-6 text-white/90 lg:text-base lg:leading-7">
               Gửi ảnh, số lượng và địa chỉ qua Zalo hoặc gọi trực tiếp. Thông tin rõ ràng giúp việc xem xét và sắp xếp khảo sát thuận tiện hơn.
             </p>
             <a
@@ -247,7 +247,7 @@ export default function ServicePage({ service }) {
               target="_blank"
               rel="noopener noreferrer"
               onClick={(event) => handleContactConversion(event, ZALO_URL, { openInNewTab: true })}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#0068FF] px-6 py-3.5 font-body text-sm font-semibold text-white sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 font-body text-sm font-bold text-[#0068FF] shadow-lg sm:w-auto"
             >
               <img src="/images/zalo-icon.png" alt="" width="22" height="22" className="h-[22px] w-[22px] object-contain" /> Zalo {PHONE_NUMBER}
             </a>

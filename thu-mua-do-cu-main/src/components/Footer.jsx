@@ -42,14 +42,14 @@ export default function Footer() {
             <div className="flex items-center gap-3 mb-5">
               <div
                 className="w-10 h-10 rounded-xl flex items-center justify-center text-white font-display font-700 text-lg flex-shrink-0"
-                style={{ background: 'linear-gradient(135deg, #D9621C, #F0923A)' }}
+                style={{ background: 'linear-gradient(135deg, #E4570F, #F97316)' }}
               >
-                TM
+                DĐ
               </div>
               <div>
-                <span className="block font-display font-600 text-cream text-[1.05rem] leading-none">Thu Mua Đồ Cũ</span>
+                <span className="block font-display font-bold text-cream text-[1.05rem] leading-none">Đồ Cũ Duy Đông</span>
                 <span className="block text-[0.6rem] font-body tracking-[0.18em] uppercase text-amber/70 mt-0.5">
-                  ĐỒ GỖ  · Các lại cửa nhôm , cửa cuốn 
+                  Cửa gỗ · Cửa nhôm · Cửa cuốn
                 </span>
               </div>
             </div>
@@ -130,7 +130,7 @@ export default function Footer() {
         {/* ── Bottom bar ── */}
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-cream/35 text-xs font-body text-center sm:text-left">
-            © {new Date().getFullYear()} Thu Mua Đồ Cũ. All rights reserved.
+            © {new Date().getFullYear()} Đồ Cũ Duy Đông. All rights reserved.
           </p>
           <p className="text-cream/25 text-xs font-body">
             Thiết kế bởi chủ nhân thương hiệu

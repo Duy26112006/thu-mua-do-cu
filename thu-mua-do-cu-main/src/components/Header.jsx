@@ -87,8 +87,8 @@ export default function Header({ forceSolid = false }) {
         transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-400 ${
           scrolled || forceSolid
-            ? 'bg-walnut/95 backdrop-blur-md shadow-warm'
-            : 'bg-transparent'
+            ? 'bg-white/95 backdrop-blur-md shadow-[0_2px_18px_rgba(28,25,23,0.08)]'
+            : 'bg-white/90 backdrop-blur-md border-b border-amber/10'
         }`}
         style={{ '--tw-bg-opacity': 1 }}
       >
@@ -102,16 +102,16 @@ export default function Header({ forceSolid = false }) {
             {/* Icon logo: chữ TM cách điệu */}
             <div
               className="w-10 h-10 rounded-xl flex items-center justify-center text-white font-display font-700 text-lg"
-              style={{ background: 'linear-gradient(135deg, #D9621C, #F0923A)' }}
+              style={{ background: 'linear-gradient(135deg, #E4570F, #F97316)' }}
             >
               DĐ
             </div>
-            <div className="leading-tight">
-              <span className="block font-display font-600 text-cream text-[1.1rem] leading-none">
+            <div className="leading-tight text-left">
+              <span className="block font-display font-bold text-walnut text-[1.05rem] leading-none">
                 ĐỒ CŨ DUY ĐÔNG
               </span>
-              <span className="block text-[0.65rem] font-body font-400 tracking-widest uppercase text-amber opacity-80">
-                Đồ gỗ · Các loại nhôm , cửa cuốn 
+              <span className="block text-[0.65rem] font-body font-400 tracking-widest uppercase text-amber mt-1">
+                Cửa gỗ · Cửa nhôm · Cửa cuốn
               </span>
             </div>
           </button>
@@ -120,10 +120,10 @@ export default function Header({ forceSolid = false }) {
           <nav className="hidden lg:flex items-center gap-8">
             <button
               onClick={() => handleNavClick(NAV_LINKS[0].href)}
-              className="group relative text-sm font-body font-500 tracking-wide text-cream/80 transition-colors duration-300 hover:text-gold"
+              className="group relative text-sm font-body font-500 tracking-wide text-charcoal transition-colors duration-300 hover:text-amber"
             >
               {NAV_LINKS[0].label}
-              <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-gold transition-all duration-300 group-hover:w-full" />
+              <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-amber transition-all duration-300 group-hover:w-full" />
             </button>
 
             <div
@@ -137,14 +137,14 @@ export default function Header({ forceSolid = false }) {
                 aria-expanded={desktopServicesOpen}
                 aria-haspopup="menu"
                 onClick={() => setDesktopServicesOpen((open) => !open)}
-                className="group relative inline-flex items-center gap-1.5 text-sm font-body font-500 tracking-wide text-cream/80 transition-colors duration-300 hover:text-gold"
+                className="group relative inline-flex items-center gap-1.5 text-sm font-body font-500 tracking-wide text-charcoal transition-colors duration-300 hover:text-amber"
               >
                 Thu mua cửa cũ
                 <ChevronDown
                   size={15}
                   className={`transition-transform duration-200 ${desktopServicesOpen ? 'rotate-180' : ''}`}
                 />
-                <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-gold transition-all duration-300 group-hover:w-full" />
+                <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-amber transition-all duration-300 group-hover:w-full" />
               </button>
 
               <AnimatePresence>
@@ -158,7 +158,7 @@ export default function Header({ forceSolid = false }) {
                   >
                     <div
                       role="menu"
-                      className="overflow-hidden rounded-2xl border border-amber/15 bg-[#FBF8F3] p-2 shadow-[0_18px_45px_rgba(19,40,61,0.2)]"
+                      className="overflow-hidden rounded-2xl border border-amber/15 bg-[#FFFFFF] p-2 shadow-[0_18px_45px_rgba(28,25,23,0.2)]"
                     >
                       {SERVICE_LINKS.map((service) => (
                         <a
@@ -182,10 +182,10 @@ export default function Header({ forceSolid = false }) {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="relative text-cream/80 hover:text-gold text-sm font-body font-500 tracking-wide transition-colors duration-300 group"
+                className="relative text-charcoal hover:text-amber text-sm font-body font-500 tracking-wide transition-colors duration-300 group"
               >
                 {link.label}
-                <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-gold group-hover:w-full transition-all duration-300" />
+                <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-amber group-hover:w-full transition-all duration-300" />
               </button>
             ))}
           </nav>
@@ -195,7 +195,7 @@ export default function Header({ forceSolid = false }) {
             <a
               href={PHONE_URL}
               onClick={(event) => handleContactConversion(event, PHONE_URL)}
-              className="flex items-center gap-2 text-sm font-body font-600 text-cream/90 hover:text-gold transition-colors duration-300 cursor-pointer"
+              className="flex items-center gap-2 text-sm font-body font-600 text-walnut hover:text-amber transition-colors duration-300 cursor-pointer"
             >
               <Phone size={15} className="text-amber" />
               {PHONE_NUMBER}
@@ -211,7 +211,7 @@ export default function Header({ forceSolid = false }) {
           {/* ── Mobile hamburger ── */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden text-cream p-1"
+            className="lg:hidden rounded-lg border border-amber/20 bg-sand p-1.5 text-walnut"
             aria-label="Toggle menu"
           >
             {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -229,7 +229,7 @@ export default function Header({ forceSolid = false }) {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.25 }}
-              className="fixed inset-0 z-40 bg-walnut/70 backdrop-blur-sm"
+              className="fixed inset-0 z-40 bg-walnut/40 backdrop-blur-sm"
               onClick={() => setMobileOpen(false)}
             />
 
@@ -240,12 +240,12 @@ export default function Header({ forceSolid = false }) {
               exit={{ x: '100%' }}
               transition={{ duration: 0.38, ease: [0.4, 0, 0.2, 1] }}
               className="fixed right-0 top-0 bottom-0 z-50 w-72 flex flex-col"
-              style={{ background: 'var(--walnut)' }}
+              style={{ background: '#FFFFFF' }}
             >
               {/* Close */}
-              <div className="flex items-center justify-between px-6 pt-5 pb-4 border-b border-white/10">
-                <span className="font-display text-cream text-xl font-600">Menu</span>
-                <button onClick={() => setMobileOpen(false)} className="text-cream/70 hover:text-cream">
+              <div className="flex items-center justify-between px-6 pt-5 pb-4 border-b border-amber/10">
+                <span className="font-display text-walnut text-xl font-700">Menu</span>
+                <button onClick={() => setMobileOpen(false)} className="text-muted hover:text-walnut">
                   <X size={22} />
                 </button>
               </div>
@@ -257,7 +257,7 @@ export default function Header({ forceSolid = false }) {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.3 }}
                   onClick={() => handleNavClick(NAV_LINKS[0].href)}
-                  className="rounded-xl px-4 py-3.5 text-left text-base font-body font-500 text-cream/85 transition-all duration-200 hover:bg-white/5 hover:text-gold"
+                  className="rounded-xl px-4 py-3.5 text-left text-base font-body font-500 text-charcoal transition-all duration-200 hover:bg-sand hover:text-amber"
                 >
                   {NAV_LINKS[0].label}
                 </motion.button>
@@ -271,7 +271,7 @@ export default function Header({ forceSolid = false }) {
                     type="button"
                     aria-expanded={mobileServicesOpen}
                     onClick={() => setMobileServicesOpen((open) => !open)}
-                    className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 text-left text-base font-body font-500 text-cream/85 transition-all duration-200 hover:bg-white/5 hover:text-gold"
+                    className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 text-left text-base font-body font-500 text-charcoal transition-all duration-200 hover:bg-sand hover:text-amber"
                   >
                     <span>Thu mua cửa cũ</span>
                     <ChevronDown
@@ -298,7 +298,7 @@ export default function Header({ forceSolid = false }) {
                                 setMobileOpen(false);
                                 setMobileServicesOpen(false);
                               }}
-                              className="block rounded-xl px-3 py-3 text-sm leading-5 text-cream/75 transition-colors hover:bg-white/5 hover:text-gold"
+                              className="block rounded-xl px-3 py-3 text-sm leading-5 text-muted transition-colors hover:bg-sand hover:text-amber"
                             >
                               {service.label}
                             </a>
@@ -316,7 +316,7 @@ export default function Header({ forceSolid = false }) {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.08 * (i + 2), duration: 0.3 }}
                     onClick={() => handleNavClick(link.href)}
-                    className="rounded-xl px-4 py-3.5 text-left text-base font-body font-500 text-cream/85 transition-all duration-200 hover:bg-white/5 hover:text-gold"
+                    className="rounded-xl px-4 py-3.5 text-left text-base font-body font-500 text-charcoal transition-all duration-200 hover:bg-sand hover:text-amber"
                   >
                     {link.label}
                   </motion.button>
@@ -324,7 +324,7 @@ export default function Header({ forceSolid = false }) {
               </nav>
 
               {/* Bottom CTA */}
-              <div className="p-6 border-t border-white/10 space-y-3">
+              <div className="p-6 border-t border-amber/10 space-y-3">
                 <a
                   href={PHONE_URL}
                   onClick={(event) => handleContactConversion(event, PHONE_URL)}

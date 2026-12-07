@@ -111,7 +111,8 @@ function ServiceCard({ service, index }) {
       className="card-hover group block cursor-pointer overflow-hidden rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-4"
       style={{
         background: '#fff',
-        boxShadow: '0 4px 24px rgba(19,40,61,0.08)',
+        border: '1px solid rgba(228,87,15,0.10)',
+        boxShadow: '0 4px 20px rgba(28,25,23,0.06)',
       }}
     >
       {/* Image */}
@@ -124,7 +125,7 @@ function ServiceCard({ service, index }) {
         {/* Icon badge */}
         <div
           className="absolute top-4 left-4 w-10 h-10 rounded-xl flex items-center justify-center text-white"
-          style={{ background: 'linear-gradient(135deg, #D9621C, #F0923A)' }}
+          style={{ background: 'linear-gradient(135deg, #E4570F, #F97316)' }}
         >
           {service.icon}
         </div>
@@ -145,7 +146,7 @@ function ServiceCard({ service, index }) {
             <span
               key={tag}
               className="text-xs font-body font-500 px-3 py-1 rounded-full"
-              style={{ background: 'var(--sand)', color: 'var(--walnut)' }}
+              style={{ background: 'var(--sand)', color: '#9A3412' }}
             >
               {tag}
             </span>
@@ -166,7 +167,7 @@ export default function Services() {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.1 });
 
   return (
-    <section id="services" className="py-24 md:py-32" style={{ background: 'var(--cream)' }}>
+    <section id="services" className="py-16 md:py-28" style={{ background: 'var(--cream)' }}>
       <div className="max-w-7xl mx-auto px-5 md:px-10 lg:px-16">
 
         {/* ── Header ── */}
@@ -175,14 +176,14 @@ export default function Services() {
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 md:mb-16"
         >
           <p className="section-tag justify-center mb-4">Dịch Vụ Của Chúng Tôi</p>
           <h2
             className="font-display font-700 text-walnut mb-4"
             style={{ fontSize: 'clamp(2rem, 4vw, 3.2rem)' }}
           >
-            Chúng Tôi Thu Mua <span className="text-gradient">Tất Cả</span>
+            Chúng Tôi Thu Mua <span className="text-amber">Tất Cả</span>
           </h2>
           <p className="font-body text-muted max-w-xl mx-auto text-base leading-relaxed">
             Từ cửa gỗ  sang trọng đến cửa nhôm Xingfa — chúng tôi định giá miễn phí,
@@ -204,26 +205,26 @@ export default function Services() {
           transition={{ duration: 0.6, delay: 0.2 }}
           viewport={{ once: true }}
           className="mt-16 rounded-3xl overflow-hidden relative flex flex-col md:flex-row items-center justify-between gap-6 p-8 md:p-12"
-          style={{ background: 'linear-gradient(135deg, var(--walnut) 0%, #4A2C18 100%)' }}
+          style={{ background: 'linear-gradient(135deg, #E4570F 0%, #F97316 100%)' }}
         >
           {/* Decorative circle */}
           <div
             className="absolute right-0 top-0 w-64 h-64 rounded-full pointer-events-none opacity-10"
-            style={{ background: 'var(--gold)', transform: 'translate(30%, -30%)' }}
+            style={{ background: '#FFFFFF', transform: 'translate(30%, -30%)' }}
           />
           <div className="relative z-10">
-            <p className="section-tag mb-3" style={{ color: 'var(--gold)' }}>Đặc biệt</p>
-            <h3 className="font-display text-cream font-700 text-2xl md:text-3xl mb-2">
-              Thanh lý toàn bộ? <span className="text-gradient">Gọi cho chúng tôi.</span>
+            <p className="mb-3 font-body text-xs font-semibold uppercase tracking-[0.2em] text-white/85">Đặc biệt</p>
+            <h3 className="font-display text-white font-700 text-2xl md:text-3xl mb-2">
+              Thanh lý toàn bộ? Gọi cho chúng tôi.
             </h3>
-            <p className="font-body text-cream/65 text-sm">
+            <p className="font-body text-white/85 text-sm">
               Thu mua nguyên căn, văn phòng, khách sạn — giá tốt nhất, nhanh nhất.
             </p>
           </div>
           <a
             href={PHONE_URL}
             onClick={(event) => handleContactConversion(event, PHONE_URL)}
-            className="btn-primary relative z-10 whitespace-nowrap text-sm flex-shrink-0"
+            className="relative z-10 inline-flex flex-shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-white px-7 py-3.5 font-body text-sm font-bold text-amber shadow-lg transition-transform hover:-translate-y-0.5"
           >
             📞 {PHONE_NUMBER}
           </a>

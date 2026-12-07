@@ -79,6 +79,20 @@
         return false;
         }
     </script>
+    <!-- Đếm chuyển đổi cho lượt bấm Gọi/Zalo trong 1-2 giây đầu, trước khi trang chạy xong.
+         Khi trang sẵn sàng (window.__contactReady = true) đoạn này tự nhường cho code chính để không đếm trùng. -->
+    <script>
+        document.addEventListener('click', function (e) {
+            if (window.__contactReady) return;
+            var a = e.target && e.target.closest && e.target.closest('a[href^="tel:"], a[href^="https://zalo.me/"]');
+            if (!a) return;
+            e.stopPropagation();
+            var href = a.getAttribute('href');
+            var ids = ['AW-18065404852/ChMJCNzriLUcELTnoKZD',
+                href.indexOf('tel:') === 0 ? 'AW-18065404852/skEoCL_e-OQcELTnoKZD' : 'AW-18065404852/QQbvCJ-e-eQcELTnoKZD'];
+            try { ids.forEach(function (id) { gtag('event', 'conversion', { send_to: id, transport_type: 'beacon' }); }); } catch (err) {}
+        }, true);
+    </script>
 </head>
 <body>
     <div id="root"></div>

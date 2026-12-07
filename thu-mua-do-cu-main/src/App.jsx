@@ -7,11 +7,17 @@ import Contact  from './components/Contact';
 import Footer   from './components/Footer';
 import ZaloFloat from './components/ZaloFloat';
 import ServicePage from './components/ServicePage';
+import { useEffect } from 'react';
 import { getServicePageFromPath } from './data/servicePages';
 
 export default function App({ path }) {
   const currentPath = path ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
   const servicePage = getServicePageFromPath(currentPath);
+
+  // Trang đã sẵn sàng: từ giờ nút Gọi/Zalo do code chính đếm chuyển đổi.
+  useEffect(() => {
+    window.__contactReady = true;
+  }, []);
 
   return (
     <>

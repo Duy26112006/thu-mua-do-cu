@@ -82,9 +82,6 @@ export default function Header({ forceSolid = false }) {
   return (
     <>
       <motion.header
-        initial={{ y: -80, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-400 ${
           scrolled || forceSolid
             ? 'bg-white/95 backdrop-blur-md shadow-[0_2px_18px_rgba(28,25,23,0.08)]'

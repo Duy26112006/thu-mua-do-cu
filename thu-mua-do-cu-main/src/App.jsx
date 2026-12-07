@@ -9,8 +9,9 @@ import ZaloFloat from './components/ZaloFloat';
 import ServicePage from './components/ServicePage';
 import { getServicePageFromPath } from './data/servicePages';
 
-export default function App() {
-  const servicePage = getServicePageFromPath(window.location.pathname);
+export default function App({ path }) {
+  const currentPath = path ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
+  const servicePage = getServicePageFromPath(currentPath);
 
   return (
     <>

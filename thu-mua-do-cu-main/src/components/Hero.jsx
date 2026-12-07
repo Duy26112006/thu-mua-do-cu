@@ -23,11 +23,8 @@ const STATS = [
   { num: '24h', label: 'Phản hồi & định giá' },
 ];
 
-const fadeUp = (delay = 0) => ({
-  initial: { opacity: 0, y: 28 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.6, delay, ease: [0.4, 0, 0.2, 1] },
-});
+// Phần đầu trang hiện ngay, không hiệu ứng mờ dần, để Google đo tốc độ tốt hơn.
+const fadeUp = () => ({ initial: false });
 
 export default function Hero() {
   return (

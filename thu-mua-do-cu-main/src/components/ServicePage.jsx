@@ -64,7 +64,7 @@ export default function ServicePage({ service }) {
                 {service.intro}
               </p>
 
-              <div className="mt-5 grid gap-3 min-[400px]:grid-cols-2 sm:mt-8 sm:flex sm:flex-row sm:flex-wrap">
+              <div className="mt-8 hidden flex-row flex-wrap gap-3 lg:flex">
                 <a
                   href={PHONE_URL}
                   onClick={(event) => handleContactConversion(event, PHONE_URL)}

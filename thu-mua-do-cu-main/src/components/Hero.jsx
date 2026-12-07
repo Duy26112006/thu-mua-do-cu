@@ -59,7 +59,7 @@ export default function Hero() {
 
           <motion.div
             {...fadeUp(0.28)}
-            className="mb-5 grid gap-3 min-[400px]:grid-cols-2 sm:flex sm:flex-wrap md:mb-7"
+            className="mb-7 hidden flex-wrap gap-3 lg:flex"
           >
             <a
               href={PHONE_URL}

@@ -43,15 +43,15 @@ export default function ZaloFloat({ phoneNumber = '0334636810', hideInitially = 
         transition={{ repeat: Infinity, duration: 0.8, repeatDelay: 1.5 }}
         aria-label={`Mở Zalo ${phoneNumber}`}
         tabIndex={isVisible ? 0 : -1}
-        className="h-14 w-14 cursor-pointer overflow-hidden rounded-full bg-[#0068FF]"
+        className="h-14 w-14 cursor-pointer overflow-hidden rounded-full bg-white p-1.5"
         style={{ boxShadow: '0 6px 24px rgba(0,104,255,0.6)' }}
       >
         <img
-          src="/images/zalo-icon.svg"
+          src="/images/zalo-icon.png"
           alt="Biểu tượng Zalo"
           width="56"
           height="56"
-          className="h-full w-full object-cover"
+          className="h-full w-full object-contain"
         />
       </motion.a>
 

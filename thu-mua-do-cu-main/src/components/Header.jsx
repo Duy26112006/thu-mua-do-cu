@@ -102,7 +102,7 @@ export default function Header({ forceSolid = false }) {
             {/* Icon logo: chữ TM cách điệu */}
             <div
               className="w-10 h-10 rounded-xl flex items-center justify-center text-white font-display font-700 text-lg"
-              style={{ background: 'linear-gradient(135deg, #C97B2A, #E8A83E)' }}
+              style={{ background: 'linear-gradient(135deg, #D9621C, #F0923A)' }}
             >
               DĐ
             </div>
@@ -158,7 +158,7 @@ export default function Header({ forceSolid = false }) {
                   >
                     <div
                       role="menu"
-                      className="overflow-hidden rounded-2xl border border-amber/15 bg-[#FFF7F5] p-2 shadow-[0_18px_45px_rgba(26,10,10,0.2)]"
+                      className="overflow-hidden rounded-2xl border border-amber/15 bg-[#FBF8F3] p-2 shadow-[0_18px_45px_rgba(19,40,61,0.2)]"
                     >
                       {SERVICE_LINKS.map((service) => (
                         <a

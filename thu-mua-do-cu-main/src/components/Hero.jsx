@@ -36,7 +36,7 @@ export default function Hero() {
     >
       <div
         className="pointer-events-none absolute -right-24 top-20 h-80 w-80 rounded-full blur-3xl md:h-[30rem] md:w-[30rem]"
-        style={{ background: 'rgba(201,123,42,0.12)' }}
+        style={{ background: 'rgba(217,98,28,0.12)' }}
       />
 
       <div className="relative z-10 mx-auto grid w-full max-w-[1400px] gap-6 px-4 pb-10 pt-[88px] md:gap-8 md:px-10 md:pb-16 md:pt-28 lg:min-h-screen lg:grid-cols-[minmax(0,1.18fr)_minmax(380px,0.82fr)] lg:items-center lg:gap-12 lg:px-12 lg:py-28 xl:gap-16 2xl:px-16">
@@ -46,13 +46,13 @@ export default function Hero() {
             className="hero-title mb-4 font-display font-700 text-cream md:mb-6"
           >
             Thu Mua{' '}
-            <span className="text-gradient md:italic">
+            <span className="text-gradient">
               Cửa Gỗ Cũ, Cửa Nhôm Kính Cũ
             </span>
             <br className="hidden md:block" />
             <span className="md:hidden">{' '}</span>
             & Cửa Nhôm Xingfa Cũ{' '}
-            <span className="text-gradient md:italic">
+            <span className="text-gradient">
               Tại TP.HCM
             </span>
           </motion.h1>
@@ -77,8 +77,8 @@ export default function Hero() {
                 className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-body text-[11px] font-600 tracking-wide md:px-4 md:py-2 md:text-xs"
                 style={{
                   background: 'rgba(255,255,255,0.08)',
-                  border: '1px solid rgba(232,168,62,0.4)',
-                  color: '#F6EDD9',
+                  border: '1px solid rgba(240,146,58,0.4)',
+                  color: '#F3ECE0',
                 }}
               >
                 <CheckCircle2 size={13} className="text-gold" />
@@ -98,14 +98,14 @@ export default function Hero() {
             className="hidden grid-cols-4 gap-px overflow-hidden rounded-2xl md:grid"
             style={{
               background: 'rgba(255,255,255,0.06)',
-              border: '1px solid rgba(232,168,62,0.2)',
+              border: '1px solid rgba(240,146,58,0.2)',
             }}
           >
             {STATS.map(({ num, label }) => (
               <div
                 key={label}
                 className="px-3 py-5 text-center backdrop-blur-sm xl:px-5"
-                style={{ background: 'rgba(44,26,14,0.38)' }}
+                style={{ background: 'rgba(19,40,61,0.38)' }}
               >
                 <div className="stat-number">{num}</div>
                 <p className="mt-1 font-body text-[10px] tracking-wide text-cream/60 xl:text-xs">
@@ -119,7 +119,7 @@ export default function Hero() {
         <motion.figure
           {...fadeUp(0.46)}
           data-mobile-hero-collage
-          className="mx-auto w-full max-w-[520px] overflow-hidden rounded-[22px] border border-amber/35 bg-[#35120e] shadow-[0_24px_65px_rgba(10,4,3,0.38)] md:rounded-[26px] lg:justify-self-end lg:rounded-[28px]"
+          className="mx-auto w-full max-w-[520px] overflow-hidden rounded-[22px] border border-amber/35 bg-[#142C44] shadow-[0_24px_65px_rgba(8,18,30,0.38)] md:rounded-[26px] lg:justify-self-end lg:rounded-[28px]"
         >
           <img
             src={HERO_IMG}
@@ -148,7 +148,7 @@ export default function Hero() {
           transition={{ repeat: Infinity, duration: 1.6, ease: 'easeInOut' }}
           className="h-8 w-px rounded-full"
           style={{
-            background: 'linear-gradient(to bottom, rgba(232,168,62,0.6), transparent)',
+            background: 'linear-gradient(to bottom, rgba(240,146,58,0.6), transparent)',
           }}
         />
       </motion.div>

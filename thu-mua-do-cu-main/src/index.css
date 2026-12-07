@@ -4,13 +4,13 @@
 
 /* ─── CSS Variables ─────────────────────────────────── */
 :root {
-    --walnut: #1A0A0A;
-    --amber: #C41E3A;
-    --gold: #E8334A;
-    --cream: #FFF5F5;
-    --sand: #FFE4E4;
-    --charcoal: #1C1C1C;
-    --muted: #7A5858;
+    --walnut: #13283D;
+    --amber: #D9621C;
+    --gold: #F0923A;
+    --cream: #F8F6F2;
+    --sand: #EEE7DC;
+    --charcoal: #1F2A37;
+    --muted: #5B6673;
 }
 
 /* ─── Base ───────────────────────────────────────────── */
@@ -58,7 +58,7 @@ h1, h2, h3, h4 {
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, var(--amber) 0%, var(--gold) 60%, #F5C878 100%);
+  background: linear-gradient(135deg, var(--amber) 0%, var(--gold) 60%, #F6B65E 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -69,11 +69,11 @@ h1, h2, h3, h4 {
   background: linear-gradient(135deg, var(--amber), var(--gold));
   color: white;
   transition: all 0.35s cubic-bezier(.4,0,.2,1);
-  box-shadow: 0 4px 20px rgba(201,123,42,0.35);
+  box-shadow: 0 4px 20px rgba(217,98,28,0.35);
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(201,123,42,0.5);
+  box-shadow: 0 8px 30px rgba(217,98,28,0.5);
 }
 
 .btn-ghost {
@@ -107,7 +107,7 @@ h1, h2, h3, h4 {
 }
 .card-hover:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 50px rgba(44,26,14,0.18);
+  box-shadow: 0 20px 50px rgba(19,40,61,0.18);
 }
 
 /* ─── Zalo float button ──────────────────────────────── */
@@ -150,8 +150,8 @@ img[loading="lazy"].loaded {
 
 .home-hero {
   background:
-    radial-gradient(circle at 88% 18%, rgba(201, 123, 42, 0.16), transparent 34%),
-    linear-gradient(155deg, #4a1b14 0%, #35120e 52%, #24100d 100%);
+    radial-gradient(circle at 88% 18%, rgba(217,98,28, 0.16), transparent 34%),
+    linear-gradient(155deg, #1B3A57 0%, #142C44 52%, #0E1F31 100%);
 }
 
 .hero-title {
@@ -169,8 +169,8 @@ img[loading="lazy"].loaded {
 @media (min-width: 1024px) {
   .home-hero {
     background:
-      radial-gradient(circle at 82% 44%, rgba(201, 123, 42, 0.2), transparent 28%),
-      linear-gradient(125deg, #4a1b14 0%, #35120e 50%, #24100d 100%);
+      radial-gradient(circle at 82% 44%, rgba(217,98,28, 0.2), transparent 28%),
+      linear-gradient(125deg, #1B3A57 0%, #142C44 50%, #0E1F31 100%);
   }
 }
 
@@ -194,7 +194,7 @@ img[loading="lazy"].loaded {
 }
 .form-input:focus {
   border-color: var(--amber);
-  box-shadow: 0 0 0 3px rgba(201,123,42,0.12);
+  box-shadow: 0 0 0 3px rgba(217,98,28,0.12);
 }
 .form-input::placeholder {
   color: var(--muted);

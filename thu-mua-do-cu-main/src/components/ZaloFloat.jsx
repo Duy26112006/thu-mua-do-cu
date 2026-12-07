@@ -47,7 +47,7 @@ export default function ZaloFloat({ phoneNumber = '0334636810', hideInitially = 
         style={{ boxShadow: '0 6px 24px rgba(0,104,255,0.6)' }}
       >
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg"
+          src="/images/zalo-icon.svg"
           alt="Biểu tượng Zalo"
           width="56"
           height="56"
@@ -67,7 +67,7 @@ export default function ZaloFloat({ phoneNumber = '0334636810', hideInitially = 
         aria-label={`Gọi ${phoneNumber}`}
         tabIndex={isVisible ? 0 : -1}
         className="flex cursor-pointer items-center gap-2 rounded-full px-4 py-3 text-sm font-semibold text-white"
-        style={{ background: '#C41E3A', boxShadow: '0 4px 20px rgba(196,30,58,0.6)' }}
+        style={{ background: '#D9621C', boxShadow: '0 4px 20px rgba(217,98,28,0.6)' }}
       >
         <span>📞</span> {phoneNumber}
       </motion.a>

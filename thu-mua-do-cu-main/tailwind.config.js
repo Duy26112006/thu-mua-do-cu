@@ -7,22 +7,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        walnut:  '#1A0A0A',
-        amber:   '#C41E3A',
-        gold:    '#E8334A',
-        cream:   '#FFF5F5',
-        sand:    '#FFE4E4',
-        charcoal:'#1C1C1C',
-        muted:   '#7A5858',
+        walnut:  '#13283D',
+        amber:   '#D9621C',
+        gold:    '#F0923A',
+        cream:   '#F8F6F2',
+        sand:    '#EEE7DC',
+        charcoal:'#1F2A37',
+        muted:   '#5B6673',
       },
       fontFamily: {
         display: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
         body:    ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        warm:   '0 8px 32px rgba(44,26,14,0.18)',
-        card:   '0 4px 24px rgba(44,26,14,0.10)',
-        hover:  '0 16px 48px rgba(44,26,14,0.22)',
+        warm:   '0 8px 32px rgba(19,40,61,0.18)',
+        card:   '0 4px 24px rgba(19,40,61,0.10)',
+        hover:  '0 16px 48px rgba(19,40,61,0.22)',
       },
       transitionDuration: {
         400: '400ms',

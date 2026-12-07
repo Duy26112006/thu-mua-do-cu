@@ -111,7 +111,7 @@ function ServiceCard({ service, index }) {
       className="card-hover group block cursor-pointer overflow-hidden rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-4"
       style={{
         background: '#fff',
-        boxShadow: '0 4px 24px rgba(44,26,14,0.08)',
+        boxShadow: '0 4px 24px rgba(19,40,61,0.08)',
       }}
     >
       {/* Image */}
@@ -124,7 +124,7 @@ function ServiceCard({ service, index }) {
         {/* Icon badge */}
         <div
           className="absolute top-4 left-4 w-10 h-10 rounded-xl flex items-center justify-center text-white"
-          style={{ background: 'linear-gradient(135deg, #C97B2A, #E8A83E)' }}
+          style={{ background: 'linear-gradient(135deg, #D9621C, #F0923A)' }}
         >
           {service.icon}
         </div>
@@ -182,7 +182,7 @@ export default function Services() {
             className="font-display font-700 text-walnut mb-4"
             style={{ fontSize: 'clamp(2rem, 4vw, 3.2rem)' }}
           >
-            Chúng Tôi Thu Mua <span className="text-gradient italic">Tất Cả</span>
+            Chúng Tôi Thu Mua <span className="text-gradient">Tất Cả</span>
           </h2>
           <p className="font-body text-muted max-w-xl mx-auto text-base leading-relaxed">
             Từ cửa gỗ  sang trọng đến cửa nhôm Xingfa — chúng tôi định giá miễn phí,
@@ -214,7 +214,7 @@ export default function Services() {
           <div className="relative z-10">
             <p className="section-tag mb-3" style={{ color: 'var(--gold)' }}>Đặc biệt</p>
             <h3 className="font-display text-cream font-700 text-2xl md:text-3xl mb-2">
-              Thanh lý toàn bộ? <span className="italic text-gradient">Gọi cho chúng tôi.</span>
+              Thanh lý toàn bộ? <span className="text-gradient">Gọi cho chúng tôi.</span>
             </h3>
             <p className="font-body text-cream/65 text-sm">
               Thu mua nguyên căn, văn phòng, khách sạn — giá tốt nhất, nhanh nhất.

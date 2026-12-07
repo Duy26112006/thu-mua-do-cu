@@ -15,7 +15,7 @@ function StepItem({ step, index }) {
   return (
     <motion.div ref={ref} initial={{ opacity: 0, x: 40 }} animate={inView ? { opacity: 1, x: 0 } : {}} transition={{ duration: 0.55, delay: index * 0.13, ease: [0.4, 0, 0.2, 1] }} className="flex items-start gap-5 group">
       <div className="flex-shrink-0 flex flex-col items-center">
-        <div className="w-14 h-14 rounded-2xl flex items-center justify-center text-white mb-2 transition-all duration-400 group-hover:scale-105" style={{ background: 'linear-gradient(135deg, var(--amber), var(--gold))', boxShadow: '0 6px 20px rgba(196,30,58,0.3)' }}>
+        <div className="w-14 h-14 rounded-2xl flex items-center justify-center text-white mb-2 transition-all duration-400 group-hover:scale-105" style={{ background: 'linear-gradient(135deg, var(--amber), var(--gold))', boxShadow: '0 6px 20px rgba(217,98,28,0.3)' }}>
           {step.icon}
         </div>
         {index < STEPS.length - 1 && (
@@ -24,7 +24,7 @@ function StepItem({ step, index }) {
       </div>
       <div className="pb-8">
         <div className="flex items-center gap-2 mb-1">
-          <span className="font-display font-700 text-3xl leading-none" style={{ color: 'rgba(196,30,58,0.15)' }}>{step.num}</span>
+          <span className="font-display font-700 text-3xl leading-none" style={{ color: 'rgba(217,98,28,0.15)' }}>{step.num}</span>
           <h3 className="font-display text-walnut font-700 text-xl">{step.title}</h3>
         </div>
         <p className="font-body text-muted text-sm leading-relaxed">{step.desc}</p>
@@ -39,7 +39,7 @@ export default function Process() {
 
   return (
     <section id="process" className="py-24 md:py-32 relative overflow-hidden" style={{ background: 'var(--sand)' }}>
-      <div className="absolute -left-32 top-1/2 -translate-y-1/2 w-96 h-96 rounded-full pointer-events-none" style={{ background: 'rgba(196,30,58,0.06)' }} />
+      <div className="absolute -left-32 top-1/2 -translate-y-1/2 w-96 h-96 rounded-full pointer-events-none" style={{ background: 'rgba(217,98,28,0.06)' }} />
 
       <div className="max-w-7xl mx-auto px-5 md:px-10 lg:px-16">
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
@@ -58,7 +58,7 @@ export default function Process() {
                 referrerPolicy="no-referrer-when-downgrade"
               />)}
             </div>
-            <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={imgInView ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 0.5, delay: 0.4 }} className="absolute -bottom-6 -right-4 md:-right-8 rounded-2xl p-5 shadow-hover" style={{ background: 'var(--walnut)', border: '1px solid rgba(196,30,58,0.3)' }}>
+            <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={imgInView ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 0.5, delay: 0.4 }} className="absolute -bottom-6 -right-4 md:-right-8 rounded-2xl p-5 shadow-hover" style={{ background: 'var(--walnut)', border: '1px solid rgba(217,98,28,0.3)' }}>
               <p className="font-body text-cream/80 text-xs leading-relaxed">📍 1364 Lê Đức Thọ<br />An Hội Đông, TP.HCM</p>
             </motion.div>
             <div className="absolute -top-4 -left-4 w-20 h-20 rounded-tl-3xl pointer-events-none" style={{ border: '3px solid var(--amber)', borderRight: 'none', borderBottom: 'none', opacity: 0.6 }} />
@@ -69,7 +69,7 @@ export default function Process() {
             <motion.div ref={headRef} initial={{ opacity: 0, y: 25 }} animate={headInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }} className="mb-12">
               <p className="section-tag mb-4">Quy Trình Thu Mua</p>
               <h2 className="font-display font-700 text-walnut mb-4" style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.8rem)' }}>
-                Chỉ <span className="text-gradient italic">4 Bước</span> Đơn Giản
+                Chỉ <span className="text-gradient">4 Bước</span> Đơn Giản
               </h2>
               <p className="font-body text-muted text-sm leading-relaxed">
                 Quy trình minh bạch, rõ ràng — bạn nhận tiền ngay trong ngày mà không cần lo lắng bất cứ điều gì.

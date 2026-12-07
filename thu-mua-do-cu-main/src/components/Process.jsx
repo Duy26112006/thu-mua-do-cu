@@ -1,7 +1,9 @@
 // Process.jsx – Quy trình 4 bước + Google Maps
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { MessageCircle, ClipboardList, Truck, BadgeCheck } from 'lucide-react';
+import { MessageCircle, ClipboardList, Truck, BadgeCheck, MapPin, Navigation } from 'lucide-react';
+
+const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=1364+L%C3%AA+%C4%90%E1%BB%A9c+Th%E1%BB%8D%2C+An+H%E1%BB%99i+%C4%90%C3%B4ng%2C+H%E1%BB%93+Ch%C3%AD+Minh';
 
 const STEPS = [
   { num: '01', icon: <MessageCircle size={28} />, title: 'Liên hệ & Mô tả', desc: 'Gọi điện hoặc nhắn tin Zalo, gửi ảnh đồ cũ cần thanh lý. Hoàn toàn miễn phí, không ràng buộc.' },
@@ -46,8 +48,22 @@ export default function Process() {
 
           {/* Left: Google Maps */}
           <motion.div ref={imgRef} initial={{ opacity: 0, x: -50 }} animate={imgInView ? { opacity: 1, x: 0 } : {}} transition={{ duration: 0.7, ease: [0.4, 0, 0.2, 1] }} className="relative">
-            <div className="rounded-3xl overflow-hidden shadow-warm" style={{ height: '480px' }}>
+            <div className="relative rounded-3xl overflow-hidden shadow-warm border border-amber/10" style={{ height: '480px', background: 'linear-gradient(160deg, #FFF6EE 0%, #FFE8D6 100%)' }}>
+              {/* Lớp nền dự phòng khi bản đồ chưa tải */}
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 p-8 text-center" style={{ backgroundImage: 'linear-gradient(rgba(228,87,15,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(228,87,15,0.07) 1px, transparent 1px)', backgroundSize: '36px 36px' }}>
+                <div className="flex h-16 w-16 items-center justify-center rounded-full text-white shadow-lg" style={{ background: 'linear-gradient(135deg, #E4570F, #F97316)' }}>
+                  <MapPin size={30} />
+                </div>
+                <div>
+                  <p className="font-display text-xl font-bold text-walnut">Đồ Cũ Duy Đông</p>
+                  <p className="mt-1 font-body text-sm text-muted">1364 Lê Đức Thọ, An Hội Đông, TP.HCM</p>
+                </div>
+                <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                  <Navigation size={16} /> Xem đường đi
+                </a>
+              </div>
               {imgInView && (<iframe
+                className="absolute inset-0"
                 title="Bản đồ Đồ Cũ Duy Đông"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.8!2d106.6546673!3d10.8551633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529bf3ddcb0ad%3A0x552b5f6ef16a0da0!2s1364%20%C4%90.%20L%C3%AA%20%C4%90%E1%BB%A9c%20Th%E1%BB%8D%2C%20Khu%20ph%E1%BB%91%202%2C%20An%20H%E1%BB%99i%20%C4%90%C3%B4ng%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh!5e0!3m2!1svi!2svn!4v1714000000000"
                 width="100%"

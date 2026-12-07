@@ -16,8 +16,8 @@ export default {
         muted:   '#7A5858',
       },
       fontFamily: {
-        display: ['"Cormorant Garamond"', 'serif'],
-        body:    ['"Plus Jakarta Sans"', 'sans-serif'],
+        display: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+        body:    ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
         warm:   '0 8px 32px rgba(44,26,14,0.18)',

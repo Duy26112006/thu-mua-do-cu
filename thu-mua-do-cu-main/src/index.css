@@ -24,7 +24,7 @@ html {
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
   background-color: var(--cream);
   color: var(--charcoal);
   overflow-x: hidden;
@@ -32,8 +32,10 @@ body {
 
 /* ─── Typography ─────────────────────────────────────── */
 h1, h2, h3, h4 {
-  font-family: 'Cormorant Garamond', serif;
-  line-height: 1.15;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
 }
 
 /* ─── Scrollbar ──────────────────────────────────────── */
@@ -174,7 +176,7 @@ img[loading="lazy"].loaded {
 
 /* ─── Number stat ────────────────────────────────────── */
 .stat-number {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
   font-size: clamp(2.1rem, 4vw, 4rem);
   font-weight: 700;
   line-height: 1;
@@ -186,7 +188,7 @@ img[loading="lazy"].loaded {
   @apply w-full px-4 py-3.5 rounded-xl text-sm outline-none;
   border: 1.5px solid var(--sand);
   background: white;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
   color: var(--charcoal);
 }

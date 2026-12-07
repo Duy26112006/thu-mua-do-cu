@@ -47,7 +47,8 @@ export default function Process() {
           {/* Left: Google Maps */}
           <motion.div ref={imgRef} initial={{ opacity: 0, x: -50 }} animate={imgInView ? { opacity: 1, x: 0 } : {}} transition={{ duration: 0.7, ease: [0.4, 0, 0.2, 1] }} className="relative">
             <div className="rounded-3xl overflow-hidden shadow-warm" style={{ height: '480px' }}>
-              <iframe
+              {imgInView && (<iframe
+                title="Bản đồ Đồ Cũ Duy Đông"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.8!2d106.6546673!3d10.8551633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529bf3ddcb0ad%3A0x552b5f6ef16a0da0!2s1364%20%C4%90.%20L%C3%AA%20%C4%90%E1%BB%A9c%20Th%E1%BB%8D%2C%20Khu%20ph%E1%BB%91%202%2C%20An%20H%E1%BB%99i%20%C4%90%C3%B4ng%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh!5e0!3m2!1svi!2svn!4v1714000000000"
                 width="100%"
                 height="100%"
@@ -55,7 +56,7 @@ export default function Process() {
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-              />
+              />)}
             </div>
             <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={imgInView ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 0.5, delay: 0.4 }} className="absolute -bottom-6 -right-4 md:-right-8 rounded-2xl p-5 shadow-hover" style={{ background: 'var(--walnut)', border: '1px solid rgba(196,30,58,0.3)' }}>
               <p className="font-body text-cream/80 text-xs leading-relaxed">📍 1364 Lê Đức Thọ<br />An Hội Đông, TP.HCM</p>

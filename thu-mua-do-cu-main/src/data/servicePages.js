@@ -57,21 +57,21 @@ export const servicePages = {
     imageAlt: 'Cửa nhôm kính cũ cần thanh lý tại TP.HCM',
     heroImages: [
       {
-        src: realImage('cua-nhom-kinh-trang-tap-ket-moi.png'),
+        src: realImage('cua-nhom-kinh-trang-tap-ket-moi.webp'),
         alt: 'Các bộ cửa nhôm kính trắng đã tháo được dựng tại điểm tập kết',
         width: 960,
         height: 1280,
         position: 'object-[50%_50%]',
       },
       {
-        src: realImage('cua-nhom-kinh-nhieu-canh-tap-ket-moi.png'),
+        src: realImage('cua-nhom-kinh-nhieu-canh-tap-ket-moi.webp'),
         alt: 'Nhiều cánh cửa nhôm kính màu trắng và xám dựng cạnh nhau',
         width: 768,
         height: 760,
         position: 'object-[55%_50%]',
       },
       {
-        src: realImage('cua-nhom-xingfa-xam-mat-tien-moi.png'),
+        src: realImage('cua-nhom-xingfa-xam-mat-tien-moi.webp'),
         alt: 'Bộ cửa nhôm Xingfa màu xám nhiều cánh lắp tại mặt tiền',
         width: 1280,
         height: 960,
